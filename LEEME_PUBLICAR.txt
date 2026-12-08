@@ -1,6 +1,9 @@
+﻿WEB INGECAMUR.ES · V30 · 07/12/2026: nueva guía «Obra nueva en suelo rústico: qué hace falta para construir y para inscribirla» (/guias/obra-nueva-en-suelo-rustico-que-hace-falta/). Parte de la V29. Lleva CNAME (ingecamur.es).
 WEB INGECAMUR.ES · V11 · 12/11/2026: página «Casos reales» (/casos/), página para pedir reseñas
 (ingecamur.es/resena, para mandar por WhatsApp al terminar un trabajo) y guía «Cómo segregar una finca rústica».
-Sin CNAME hasta que llegue el dominio. Falta: foto del edificio de la Gran Vía.
+16/11/2026: EL DOMINIO ingecamur.es YA APUNTA A GITHUB (DNS en IONOS + Custom domain en GitHub Pages).
+Desde ahora cada versión que se suba DEBE llevar el archivo CNAME (contenido: ingecamur.es); si se sube sin él, la web deja de verse en ingecamur.es.
+Falta: foto del edificio de la Gran Vía.
 ====================================
 
 Qué es esta carpeta

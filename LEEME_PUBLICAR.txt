@@ -1,4 +1,4 @@
-﻿WEB INGECAMUR.ES · V30 · 07/12/2026: nueva guía «Obra nueva en suelo rústico: qué hace falta para construir y para inscribirla» (/guias/obra-nueva-en-suelo-rustico-que-hace-falta/). Parte de la V29. Lleva CNAME (ingecamur.es).
+WEB INGECAMUR.ES · V33 · 13/12/2026: nueva guía «Qué es un GML y cómo conseguirlo: lo que piden la notaría y el Registro» (/guias/que-es-un-gml-y-como-conseguirlo/). Parte de la V32. Lleva CNAME (ingecamur.es). Se publica sola con la tarea diaria de las 5:07 (GitHub); no hace falta arrastrar nada.
 WEB INGECAMUR.ES · V11 · 12/11/2026: página «Casos reales» (/casos/), página para pedir reseñas
 (ingecamur.es/resena, para mandar por WhatsApp al terminar un trabajo) y guía «Cómo segregar una finca rústica».
 16/11/2026: EL DOMINIO ingecamur.es YA APUNTA A GITHUB (DNS en IONOS + Custom domain en GitHub Pages).
